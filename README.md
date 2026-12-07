@@ -5,7 +5,7 @@
 **B.Tech IT (IMG) @ ABV-IIITM, Gwalior** · Full-Stack, AI Workflows & Open-Source Contributor
 
 [![GitHub](https://img.shields.io/badge/GitHub-DRJ--YDV-181717?style=for-the-badge&logo=github)](https://github.com/DRJ-YDV)
-[![Email](https://img.shields.io/badge/Email-drjofficial%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:drjofficial@gmail.com)
+[![Email](https://img.shields.io/badge/Email-drjofficial18%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:drjofficial@gmail.com)
 
 </div>
 
