@@ -1,0 +1,84 @@
+<svg width="1040" height="300" viewBox="0 0 1040 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1040" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0D1526" />
+      <stop offset="100%" stop-color="#081826" />
+    </linearGradient>
+    <radialGradient id="heroSpotlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(520 118) rotate(90) scale(165 460)">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="-65" x2="0" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E6F4FE" />
+      <stop offset="100%" stop-color="#A5F3FC" />
+    </linearGradient>
+    <linearGradient id="topGlow" x1="60" y1="0" x2="980" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="30%" stop-color="#00F5D4" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ruleGrad" x1="250" y1="0" x2="790" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="heroDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.38" />
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="1038" height="298" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="1" y="1" width="1038" height="298" rx="18" fill="url(#heroBg)" />
+    <rect x="1" y="1" width="1038" height="298" fill="url(#heroDots)" />
+    <rect x="1" y="1" width="1038" height="298" fill="url(#heroSpotlight)" />
+
+    <!-- Subtle Architectural Corner Accents -->
+    <path d="M 26 42 L 26 24 L 44 24" stroke="#00F5D4" stroke-opacity="0.45" stroke-width="1.5" />
+    <path d="M 1014 42 L 1014 24 L 996 24" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <path d="M 26 258 L 26 276 L 44 276" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <path d="M 1014 258 L 1014 276 L 996 276" stroke="#00F5D4" stroke-opacity="0.45" stroke-width="1.5" />
+
+    <!-- Centered All-Caps Name (Felix Titling Vector Outlines) -->
+    <g transform="translate(179.25, 118)" fill="url(#nameGrad)">
+      <path d="M78 1458V1473H754Q1012 1473 1161.5 1432.5Q1311 1392 1422.0 1305.0Q1533 1218 1598.0 1082.5Q1663 947 1663 780Q1663 619 1595.5 463.5Q1528 308 1412.0 195.5Q1296 83 1167.5 41.5Q1039 0 770 0H78V14H96Q150 14 167.0 57.5Q184 101 184 215V1288Q184 1408 163.5 1433.0Q143 1458 78 1458ZM580 1442H354V299Q354 191 390.5 138.5Q427 86 515.0 62.5Q603 39 752 39Q1166 39 1333.5 251.5Q1501 464 1501 715Q1501 1010 1271.5 1226.0Q1042 1442 580 1442Z" transform="translate(0.00, 0) scale(0.038086, -0.038086)" />
+      <path d="M1161 735H352V168Q352 88 359.5 66.0Q367 44 387.5 29.0Q408 14 459 14V0H78V14Q182 7 182 115V1300Q182 1401 165.5 1428.0Q149 1455 78 1458V1473H459V1458Q396 1454 374.0 1434.0Q352 1414 352 1352V776H1161V1303Q1161 1393 1145.5 1425.5Q1130 1458 1059 1458V1473H1436V1458Q1391 1458 1369.0 1447.5Q1347 1437 1339.0 1415.0Q1331 1393 1331 1303V172Q1331 85 1339.0 63.5Q1347 42 1367.0 28.0Q1387 14 1436 14V0H1059V14Q1120 14 1140.5 39.0Q1161 64 1161 174Z" transform="translate(69.47, 0) scale(0.038086, -0.038086)" />
+      <path d="M80 1456V1473H1006V1270H991Q961 1383 940.5 1403.0Q920 1423 840 1423H354V762H805Q872 762 890.0 774.5Q908 787 909 811H924V672H909Q904 701 885.5 711.0Q867 721 817 721H354V266Q354 163 373.0 117.5Q392 72 433.5 60.5Q475 49 559 49H819Q943 49 977.5 57.5Q1012 66 1036.0 91.5Q1060 117 1073 203H1087V0H80V14Q131 17 157.5 33.5Q184 50 184 119V1309Q184 1390 170.0 1423.0Q156 1456 80 1456Z" transform="translate(130.83, 0) scale(0.038086, -0.038086)" />
+      <path d="M80 1456V1473H1006V1270H991Q961 1383 940.5 1403.0Q920 1423 840 1423H354V762H805Q872 762 890.0 774.5Q908 787 909 811H924V672H909Q904 701 885.5 711.0Q867 721 817 721H354V266Q354 163 373.0 117.5Q392 72 433.5 60.5Q475 49 559 49H819Q943 49 977.5 57.5Q1012 66 1036.0 91.5Q1060 117 1073 203H1087V0H80V14Q131 17 157.5 33.5Q184 50 184 119V1309Q184 1390 170.0 1423.0Q156 1456 80 1456Z" transform="translate(176.72, 0) scale(0.038086, -0.038086)" />
+      <path d="M80 1458V1473H498Q657 1473 728.0 1466.0Q799 1459 873.5 1419.5Q948 1380 986.0 1312.5Q1024 1245 1024 1147Q1024 1035 956.5 933.5Q889 832 766 762L870 602Q904 542 1050.5 339.0Q1197 136 1277.0 91.5Q1357 47 1432 47Q1506 47 1602 104L1608 84Q1488 -14 1296 -14Q1168 -14 1076.0 61.5Q984 137 756 477Q754 479 754 481L606 709L475 705H356V141Q356 73 374.0 43.5Q392 14 461 14V0H80V14Q151 17 168.5 44.0Q186 71 186 154V1325Q186 1382 171.0 1419.5Q156 1457 80 1458ZM356 1434V743H510Q692 743 780.0 829.0Q868 915 868 1055Q868 1191 781.5 1312.5Q695 1434 477 1434Z" transform="translate(222.61, 0) scale(0.038086, -0.038086)" />
+      <path d="M856 678H426L203 121Q180 61 180 47Q180 14 229 14V0H10V14Q54 14 84.0 35.5Q114 57 150 147L684 1495H709L1235 193Q1235 183 1275.5 98.5Q1316 14 1399 14V0H1055V14Q1102 14 1102 51Q1102 76 1079 131Q1075 135 1072 144Q1070 154 1069 154ZM440 719H838L639 1221Z" transform="translate(288.01, 0) scale(0.038086, -0.038086)" />
+      <path d="M70 1473H465V1458Q389 1458 370.5 1427.0Q352 1396 352 1327V74Q352 -105 340.0 -193.0Q328 -281 286.0 -347.5Q244 -414 175.0 -454.0Q106 -494 14 -494Q-74 -494 -166 -463L-164 -446Q-137 -455 -84 -455Q46 -455 114.0 -360.0Q182 -265 182 -35V1321Q182 1412 159.5 1435.0Q137 1458 70 1458Z" transform="translate(345.29, 0) scale(0.038086, -0.038086)" />
+      <path d="M940 1473H1161V1458Q1119 1455 1092.0 1438.0Q1065 1421 1030 1368L670 823V147Q670 65 691.0 39.5Q712 14 782 14V0H389V14Q502 7 502 103L500 145V768L139 1366Q82 1461 12 1458V1473H360V1458Q311 1458 311 1421Q311 1402 336 1362L633 872L958 1366Q967 1374 978.0 1395.5Q989 1417 989 1425Q989 1458 946 1458H940Z" transform="translate(395.48, 0) scale(0.038086, -0.038086)" />
+      <path d="M856 678H426L203 121Q180 61 180 47Q180 14 229 14V0H10V14Q54 14 84.0 35.5Q114 57 150 147L684 1495H709L1235 193Q1235 183 1275.5 98.5Q1316 14 1399 14V0H1055V14Q1102 14 1102 51Q1102 76 1079 131Q1075 135 1072 144Q1070 154 1069 154ZM440 719H838L639 1221Z" transform="translate(443.82, 0) scale(0.038086, -0.038086)" />
+      <path d="M78 1458V1473H754Q1012 1473 1161.5 1432.5Q1311 1392 1422.0 1305.0Q1533 1218 1598.0 1082.5Q1663 947 1663 780Q1663 619 1595.5 463.5Q1528 308 1412.0 195.5Q1296 83 1167.5 41.5Q1039 0 770 0H78V14H96Q150 14 167.0 57.5Q184 101 184 215V1288Q184 1408 163.5 1433.0Q143 1458 78 1458ZM580 1442H354V299Q354 191 390.5 138.5Q427 86 515.0 62.5Q603 39 752 39Q1166 39 1333.5 251.5Q1501 464 1501 715Q1501 1010 1271.5 1226.0Q1042 1442 580 1442Z" transform="translate(501.10, 0) scale(0.038086, -0.038086)" />
+      <path d="M856 678H426L203 121Q180 61 180 47Q180 14 229 14V0H10V14Q54 14 84.0 35.5Q114 57 150 147L684 1495H709L1235 193Q1235 183 1275.5 98.5Q1316 14 1399 14V0H1055V14Q1102 14 1102 51Q1102 76 1079 131Q1075 135 1072 144Q1070 154 1069 154ZM440 719H838L639 1221Z" transform="translate(570.57, 0) scale(0.038086, -0.038086)" />
+      <path d="M719 -23H700L176 1274Q120 1411 84.0 1434.5Q48 1458 10 1458V1473H350V1458Q305 1461 305 1423Q305 1408 311 1391L768 256L1222 1390Q1231 1413 1231 1427Q1231 1461 1178 1458V1473H1399V1458Q1376 1458 1350.5 1451.5Q1325 1445 1298.0 1400.0Q1271 1355 1270 1352Z" transform="translate(627.85, 0) scale(0.038086, -0.038086)" />
+    </g>
+
+    <!-- Refined Accent Rule -->
+    <rect x="250" y="142" width="540" height="1.8" rx="0.9" fill="url(#ruleGrad)" />
+
+    <!-- Degree & College Name -->
+    <text x="520" y="180" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" letter-spacing="1.4" text-anchor="middle">
+      INTEGRATED B.TECH (IT) + MBA  ·  ABV-IIITM GWALIOR
+    </text>
+
+    <!-- Short, Passionate & Professional Intro -->
+    <text x="520" y="220" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" text-anchor="middle">
+      Driven by curiosity and craft — engineering scalable full-stack systems,
+    </text>
+    <text x="520" y="244" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" text-anchor="middle">
+      applied AI tools, and open-source software that solves real-world problems.
+    </text>
+  </g>
+
+  <rect x="1" y="1" width="1038" height="298" rx="18" stroke="#30363D" stroke-width="1.5" />
+  <rect x="60" y="1" width="920" height="2.5" rx="1.25" fill="url(#topGlow)" />
+</svg>

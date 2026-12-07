@@ -1,7 +1,7 @@
-<!-- Hero Banner (Self-Hosted & Auto-Updated) -->
+<!-- Hero Banner (Self-Hosted) -->
 <div align="center">
   <a href="https://github.com/DRJ-YDV">
-    <img src="./assets/hero-banner.svg" width="100%" alt="Dheeraj Yadav — Full-Stack Engineer, Applied AI & Open Source" />
+    <img src="./assets/hero.svg" width="100%" alt="DHEERAJ YADAV — Integrated B.Tech (IT) + MBA · ABV-IIITM Gwalior" />
   </a>
 </div>
 

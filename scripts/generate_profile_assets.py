@@ -628,7 +628,6 @@ def main() -> None:
     DATA_CACHE_PATH.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
 
     outputs = {
-        ASSETS_DIR / "hero-banner.svg": render_hero_banner(),
         ASSETS_DIR / "whoami.svg": render_whoami(),
         ASSETS_DIR / "sysinfo.svg": render_sysinfo(),
         ASSETS_DIR / "github-stats.svg": render_github_stats(gh),
