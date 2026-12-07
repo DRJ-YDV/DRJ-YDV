@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**DRJ-YDV/DRJ-YDV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Dheeraj Yadav (`@DRJ-YDV`)
 
-Here are some ideas to get you started:
+**B.Tech IT (IMG) @ ABV-IIITM, Gwalior** · Full-Stack, AI Workflows & Open-Source Contributor
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-DRJ--YDV-181717?style=for-the-badge&logo=github)](https://github.com/DRJ-YDV)
+[![Email](https://img.shields.io/badge/Email-drjofficial%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:drjofficial@gmail.com)
+
+</div>
+
+```text
+$ whoami
+Dheeraj Yadav — Software Engineer & B.Tech IT Student @ ABV-IIITM Gwalior (2024–present)
+
+$ stack --core
+Languages   :: C++ | TypeScript | JavaScript | Python | C | Java | SQL
+Frontend    :: React | HTML5 | CSS3
+Backend     :: Node.js | Express | REST APIs
+Tooling     :: Git | GitHub | VS Code | Linux / Windows 11
+
+$ focus --current
+- Building full-stack web apps with LLM and data-processing pipelines
+- Contributing bug reports and fixes to open-source ML & systems projects (sktime, rizin)
+- Sharpening Data Structures & Algorithms in C++
