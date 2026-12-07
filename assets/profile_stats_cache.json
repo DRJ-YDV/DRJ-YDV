@@ -2,12 +2,12 @@
   "github": {
     "public_repos": 19,
     "followers": 1,
-    "total_contributions": 527,
-    "total_commits": 477,
+    "total_contributions": 528,
+    "total_commits": 478,
     "total_prs": 22,
     "merged_prs": 4,
     "total_issues": 11,
-    "current_streak": 7,
+    "current_streak": 8,
     "longest_streak": 21,
     "original_repo_count": 8,
     "languages": [
@@ -43,10 +43,6 @@
       }
     ],
     "daily_35": [
-      {
-        "date": "2026-11-03",
-        "contributionCount": 0
-      },
       {
         "date": "2026-11-04",
         "contributionCount": 1
@@ -182,54 +178,11 @@
       {
         "date": "2026-12-07",
         "contributionCount": 16
+      },
+      {
+        "date": "2026-12-08",
+        "contributionCount": 1
       }
-    ]
-  },
-  "leetcode": {
-    "solved_all": 472,
-    "solved_easy": 193,
-    "solved_medium": 230,
-    "solved_hard": 49,
-    "rating": 1862,
-    "global_ranking": 53003,
-    "attended_contests": 17,
-    "top_percentage": 6.07,
-    "max_streak": 78,
-    "active_days": 238,
-    "badge_title": "Knight",
-    "top_tags": [
-      [
-        "Arrays",
-        267
-      ],
-      [
-        "Strings",
-        111
-      ],
-      [
-        "Hash Table",
-        91
-      ],
-      [
-        "Two Pointers",
-        66
-      ],
-      [
-        "Binary Search",
-        51
-      ],
-      [
-        "Dynamic Prog.",
-        46
-      ],
-      [
-        "Trees",
-        34
-      ],
-      [
-        "Graphs",
-        14
-      ]
     ]
   }
 }

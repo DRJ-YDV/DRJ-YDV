@@ -34,6 +34,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: refresh live GitHub and LeetCode telemetry SVGs"
+            git commit -m "chore: refresh live GitHub telemetry SVGs"
             git push
           fi

@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Dheeraj_Yadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/Drj_Ydv/">
-    <img src="https://img.shields.io/badge/LeetCode-Knight_1862_(Top_6.07%25)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Knight" />
+    <img src="https://img.shields.io/badge/LeetCode-Drj__Ydv-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="mailto:drjofficial18@gmail.com">
     <img src="https://img.shields.io/badge/Email-drjofficial18%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -28,51 +28,20 @@
 
 <!-- Terminal Snapshot & Runtime Stack Cards -->
 <div align="center">
-  <img src="./assets/whoami.svg" width="49%" alt="Dheeraj Yadav Engineering Snapshot" />
+  <img src="./assets/whoami.svg" width="49%" alt="Dheeraj Yadav Developer Snapshot" />
   <img src="./assets/sysinfo.svg" width="49%" alt="Dheeraj Yadav Runtime and Tech Stack" />
 </div>
 
 ---
 
-### 💼 Experience & Credentials
-
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <h4>🚀 Software Development Engineer (SDE) Intern — <a href="https://www.linkedin.com/in/dheeraj-yadav-21755b322/">Bluestock Fintech</a></h4>
-      <sub><code>Mar 2026 – Apr 2026</code> · <code>React.js</code> · <code>Styled Components</code> · <code>Mobile-First UI</code></sub>
-      <ul>
-        <li>Built a browser-based puzzle game capstone project with a mobile-first redesign, improving cross-device responsiveness and reducing initial page load time by <b>~40%</b>.</li>
-        <li>Engineered custom puzzle logic and game flow inspired by real-world daily puzzle platforms, supporting <b>100+ unique puzzle configurations</b>.</li>
-        <li>Rebuilt the UI/UX using hand-written modular components, boosting engagement and reducing user drop-off.</li>
-      </ul>
-    </td>
-    <td width="42%" valign="top">
-      <h4>🎓 Education</h4>
-      <b>ABV-IIITM Gwalior</b><br />
-      <sub>Integrated B.Tech. in IT + MBA · <code>2024 – 2029</code></sub><br />
-      <sub>Cumulative GPA: <b>7.5 / 10</b></sub>
-      <br /><br />
-      <h4>🏅 Certifications &amp; Honors</h4>
-      <ul>
-        <li><b>Deloitte Australia</b> — Technology Job Simulation <sub>(Forage · Oct 2025)</sub></li>
-        <li><b>LeetCode Knight</b> — <code>1862</code> Rating <sub>(Top 6.07% Global)</sub></li>
-        <li><b>GitHub</b> — Pair Extraordinaire Achievement</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🚀 Featured Engineering Builds
+### 🚀 Featured Builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/DRJ-YDV/ai-resume-analyzer">Resumind — AI Resume Analyzer</a></h3>
       <p>
-        Full-stack resume &amp; JD analyzer using <b>Puter.js AI</b> and <b>Tesseract.js OCR</b> to parse documents in <b>&lt; 3s</b>, delivering ATS scoring with <b>~90% keyword match accuracy</b> and live skill-gap feedback via <b>Zustand</b>.
+        Client-side PDF resume reviewer &amp; job matcher combining <b>Puter.js AI</b>, <b>Tesseract.js OCR</b>, and <b>Zustand</b> for fast ATS scoring, structural feedback, and live skill-gap insights.
       </p>
       <p>
         <a href="https://ai-resume-analyzer-orpin-five.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-00F5D4?style=flat-square&logo=vercel&logoColor=090D16" alt="Live Demo" /></a>
@@ -84,7 +53,7 @@
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/DRJ-YDV/Cinebook">CineBook — Cinema Booking Platform</a></h3>
       <p>
-        Full-stack movie discovery and interactive seat-booking platform built with <b>TanStack Start</b>, <b>MongoDB</b>, and <b>TMDB APIs</b>. Features <b>30-min TTL server caching</b>, mock-data fallback, seat holds, and Razorpay test checkout.
+        Full-stack movie discovery and interactive seat-booking app powered by <b>TanStack Start</b>, <b>MongoDB</b>, and <b>TMDB APIs</b> with TTL server caching, seat holds, and Razorpay test checkout.
       </p>
       <p>
         <a href="https://cinebook-mocha-one.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-00F5D4?style=flat-square&logo=vercel&logoColor=090D16" alt="Live Demo" /></a>
@@ -96,22 +65,22 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/DRJ-YDV/AdaptiveLearn-AI">AdaptiveLearn AI &amp; AI Collaboration</a></h3>
+      <h3>🧠 <a href="https://github.com/DRJ-YDV/AdaptiveLearn-AI">AdaptiveLearn AI</a></h3>
       <p>
-        Multimodal course-grounded AI workspace (<b>Hackathon Track D</b>) indexing lectures, PDFs, and slides with <b>Gemini API</b> &amp; RAGAS eval. Also engineered an ML task-collaboration selector trained on <b>6,000+ synthetic samples</b>.
+        Multimodal, course-grounded learning workspace indexing lecture videos, PDFs, and slides with <b>Gemini API</b> embeddings, timestamped RAG tutoring, adaptive quizzes, and study planning.
       </p>
       <p>
         <a href="https://adaptive-learn-ai-op8i.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-00F5D4?style=flat-square&logo=vercel&logoColor=090D16" alt="Live Demo" /></a>
         <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI" />
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/Python_/_ML-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python ML" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/DRJ-YDV/CONVO">CONVO</a> &amp; <a href="https://github.com/DRJ-YDV/DSA">C++ DSA Vault</a></h3>
+      <h3>⚡ <a href="https://github.com/DRJ-YDV/CONVO">CONVO</a> &amp; <a href="https://github.com/DRJ-YDV/DSA">C++ DSA</a></h3>
       <p>
-        <b>CONVO:</b> Full-stack real-time chat app (MERN + <b>Socket.io</b>) with auth, profile uploads, and custom themes.<br />
-        <b>DSA:</b> <b>150+</b> structured C++ solutions across Graphs, DP, Tries, Segment Trees, and competitive contests.
+        <b>CONVO:</b> Real-time MERN + <b>Socket.io</b> chat application with authentication, profile uploads, and custom themes.<br />
+        <b>DSA:</b> Structured C++ implementations across Graphs, DP, Trees, Tries, and algorithmic contests.
       </p>
       <p>
         <a href="https://convo-ztrd.onrender.com"><img src="https://img.shields.io/badge/CONVO-Render-38BDF8?style=flat-square&logo=render&logoColor=090D16" alt="CONVO Live" /></a>
@@ -137,33 +106,10 @@
 
 ---
 
-### ⚔️ Competitive Programming & LeetCode
-
-<div align="center">
-  <a href="https://leetcode.com/u/Drj_Ydv/">
-    <img src="./assets/leetcode-card.svg" width="100%" alt="Drj_Ydv LeetCode Knight Stats" />
-  </a>
-</div>
-
----
-
-### 🛠️ Tech Stack & Arsenal
+### 🛠️ Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp,ts,js,py,c,react,nodejs,express,tailwind,mongodb,mysql,vite,git,github,vscode,linux&perline=8" alt="Tech Stack Icons" />
-</div>
-
-<br />
-
-<div align="center">
-
-| Category | Core Technologies |
-| :--- | :--- |
-| **Languages** | `C/C++` · `TypeScript` · `JavaScript (ES6+)` · `Python` · `HTML5` · `CSS3` · `SQL` · `Shell Script` · `Verilog` |
-| **Frontend & UI** | `React.js` · `TanStack Start` · `Tailwind CSS` · `Styled Components` · `Bootstrap` · `Zustand` · `Vite` |
-| **Backend & Data** | `Node.js` · `Express.js` · `MongoDB` · `MySQL` · `Socket.io` · `REST APIs` · `Playwright` |
-| **AI, ML & Cloud** | `Gemini AI` · `Puter.js AI` · `Tesseract.js OCR` · `Python/ML` · `Vercel` · `Render` · `Git & GitHub Actions` |
-
 </div>
 
 ---
@@ -195,5 +141,5 @@
 <br />
 
 <div align="center">
-  <sub>Auto-synced daily via GitHub Actions · Built by <a href="https://github.com/DRJ-YDV">Dheeraj Yadav</a></sub>
+  <sub>Auto-synced daily via GitHub Actions · <a href="https://github.com/DRJ-YDV">DRJ-YDV</a></sub>
 </div>
