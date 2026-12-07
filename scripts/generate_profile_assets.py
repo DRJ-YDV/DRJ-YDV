@@ -232,177 +232,161 @@ def svg_shell_defs(uid: str, width: int, height: int, accent_a: str = "#00F5D4",
   </defs>"""
 
 
-def render_hero_banner() -> str:
-    w, h = 1040, 330
-
+def render_whoami() -> str:
+    w, h = 900, 320
     return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes whoPulse {{ 0%, 100% {{ opacity: 0.45; }} 50% {{ opacity: 1; }} }}
+    @keyframes whoBlink {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
+    @keyframes whoGlow {{ 0%, 100% {{ opacity: 0.7; }} 50% {{ opacity: 1; }} }}
+    @keyframes whoSweep {{ 0% {{ transform: translateX(-260px); opacity: 0; }} 20% {{ opacity: 0.9; }} 80% {{ opacity: 0.9; }} 100% {{ transform: translateX(920px); opacity: 0; }} }}
+    .dot-pulse {{ animation: whoPulse 2.4s ease-in-out infinite; }}
+    .dot-b {{ animation: whoPulse 3s ease-in-out 0.4s infinite; }}
+    .dot-c {{ animation: whoPulse 3s ease-in-out 0.9s infinite; }}
+    .dot-d {{ animation: whoPulse 3s ease-in-out 1.4s infinite; }}
+    .cursor {{ animation: whoBlink 1.1s steps(1, end) infinite; }}
+    .glow {{ animation: whoGlow 5s ease-in-out infinite; }}
+    .sweep {{ animation: whoSweep 5.5s ease-in-out infinite; }}
+  </style>
+{svg_shell_defs("who", w, h, "#00F5D4", "#38BDF8")}
   <defs>
-    <linearGradient id="heroBg" x1="0" y1="0" x2="{w}" y2="{h}" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="50%" stop-color="#0D1628" />
-      <stop offset="100%" stop-color="#091E2C" />
-    </linearGradient>
-    <radialGradient id="heroCenterGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
-      gradientTransform="translate(520 115) rotate(90) scale(170 440)">
-      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.18" />
-      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.07" />
-      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="heroTopBar" x1="40" y1="0" x2="{w - 40}" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="whoBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
-      <stop offset="30%" stop-color="#00F5D4" stop-opacity="0.95" />
-      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="heroNameRule" x1="340" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
-      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.95" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
-    <pattern id="heroDots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.45" />
-    </pattern>
-    <clipPath id="heroClip">
-      <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" />
-    </clipPath>
   </defs>
-  <g clip-path="url(#heroClip)">
-    <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" fill="url(#heroBg)" />
-    <rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#heroDots)" />
-    <rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#heroCenterGlow)" />
-
-    <!-- Decorative Cyberpunk Wave Accent at Top -->
-    <path d="M 0 68 Q 260 22 520 56 T 1040 42 L 1040 0 L 0 0 Z" fill="#0F3460" fill-opacity="0.22" />
-
-    <!-- Centered Terminal Handle Pill -->
-    <rect x="355" y="30" width="330" height="28" rx="14" fill="#00F5D4" fill-opacity="0.1" stroke="#00F5D4" stroke-opacity="0.4" stroke-width="1" />
-    <circle cx="375" cy="44" r="4.5" fill="#00F5D4" />
-    <text x="530" y="48.5" fill="#00F5D4" font-family="{FONT_MONO}" font-size="12" font-weight="600" letter-spacing="0.8" text-anchor="middle">~/DRJ-YDV  •  FULL-STACK &amp; AI</text>
-
-    <!-- Front & Bold Centered Name -->
-    <text x="520" y="128" fill="#FFFFFF" font-family="{FONT_SANS}" font-size="66" font-weight="900" letter-spacing="-1.2" text-anchor="middle">Dheeraj Yadav</text>
-    <rect x="340" y="144" width="360" height="2" rx="1" fill="url(#heroNameRule)" />
-
-    <!-- Centered Role & Subtitle -->
-    <text x="520" y="178" fill="#A5D6FF" font-family="{FONT_SANS}" font-size="20" font-weight="600" text-anchor="middle">Full-Stack Engineer  •  Applied AI Systems  •  Open-Source Contributor</text>
-    <text x="520" y="206" fill="#8B949E" font-family="{FONT_MONO}" font-size="13" text-anchor="middle">TypeScript · React · Node.js · C++ · Python   |   ABV-IIITM Gwalior</text>
-
-    <!-- Bottom 3 Centered Engineering Pillars -->
-    <rect x="36" y="236" width="306" height="64" rx="12" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1" />
-    <rect x="36" y="236" width="4" height="64" rx="2" fill="#00F5D4" />
-    <text x="56" y="261" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.9">SHIPPING CODE</text>
-    <text x="56" y="284" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15" font-weight="700">MERN, TypeScript &amp; AI Apps</text>
-
-    <rect x="367" y="236" width="306" height="64" rx="12" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1" />
-    <rect x="367" y="236" width="4" height="64" rx="2" fill="#A78BFA" />
-    <text x="387" y="261" fill="#A78BFA" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.9">OPEN SOURCE</text>
-    <text x="387" y="284" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15" font-weight="700">sktime · DeepLense · cutlass · rizin</text>
-
-    <rect x="698" y="236" width="306" height="64" rx="12" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1" />
-    <rect x="698" y="236" width="4" height="64" rx="2" fill="#38BDF8" />
-    <text x="718" y="261" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.9">CORE FOCUS</text>
-    <text x="718" y="284" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15" font-weight="700">Web Systems, ML Tooling &amp; C++</text>
-  </g>
-  <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" stroke="#30363D" stroke-width="1.5" />
-  <rect x="40" y="1" width="{w - 80}" height="2.5" rx="1.25" fill="url(#heroTopBar)" />
-</svg>"""
-
-
-def render_whoami() -> str:
-    w, h = 540, 320
-    return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg">
-{svg_shell_defs("who", w, h, "#00F5D4", "#38BDF8")}
   <g clip-path="url(#whoClip)">
     <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="16" fill="url(#whoBg)" />
     <rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#whoDots)" />
-    <rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#whoGlow)" />
+    <rect class="glow" x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#whoGlow)" />
 
-    <rect x="1" y="1" width="{w - 2}" height="40" fill="#161B22" fill-opacity="0.9" />
-    <line x1="1" y1="41" x2="{w - 1}" y2="41" stroke="#21262D" stroke-width="1" />
-    <circle cx="22" cy="21" r="4.5" fill="#FF5F56" />
-    <circle cx="38" cy="21" r="4.5" fill="#FFBD2E" />
-    <circle cx="54" cy="21" r="4.5" fill="#27C93F" />
-    <text x="74" y="25" fill="#8B949E" font-family="{FONT_MONO}" font-size="11.5">~/DRJ-YDV/whoami</text>
+    <!-- Window Title Bar -->
+    <rect x="1" y="1" width="{w - 2}" height="44" fill="#161B22" fill-opacity="0.92" />
+    <line x1="1" y1="45" x2="{w - 1}" y2="45" stroke="#21262D" stroke-width="1" />
+    <circle cx="26" cy="23" r="5" fill="#FF5F56" />
+    <circle cx="44" cy="23" r="5" fill="#FFBD2E" />
+    <circle cx="62" cy="23" r="5" fill="#27C93F" />
+    <text x="84" y="27.5" fill="#8B949E" font-family="{FONT_MONO}" font-size="13">~/DRJ-YDV/whoami</text>
 
-    <rect x="404" y="10" width="116" height="22" rx="11" fill="#00F5D4" fill-opacity="0.1" stroke="#00F5D4" stroke-opacity="0.45" stroke-width="1" />
-    <circle cx="418" cy="21" r="3.5" fill="#00F5D4" />
-    <text x="428" y="25" fill="#00F5D4" font-family="{FONT_MONO}" font-size="10" font-weight="600" letter-spacing="0.5">ONLINE</text>
+    <rect x="748" y="11" width="124" height="24" rx="12" fill="#00F5D4" fill-opacity="0.1" stroke="#00F5D4" stroke-opacity="0.45" stroke-width="1" />
+    <circle class="dot-pulse" cx="766" cy="23" r="4" fill="#00F5D4" />
+    <text x="778" y="27" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.7">ONLINE</text>
 
-    <text x="28" y="79" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="22" font-weight="700">Dheeraj Yadav</text>
-    <rect x="196" y="60" width="96" height="23" rx="6" fill="#1F2937" stroke="#30363D" stroke-width="1" />
-    <text x="244" y="75.5" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="600" text-anchor="middle">@DRJ-YDV</text>
-    <text x="28" y="103" fill="#8B949E" font-family="{FONT_SANS}" font-size="13">ABV-IIITM Gwalior  ·  B.Tech IT + MBA  ·  India</text>
+    <!-- Header Row -->
+    <text x="34" y="88" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="27" font-weight="800">Dheeraj Yadav</text>
+    <rect x="234" y="65" width="110" height="27" rx="7" fill="#1F2937" stroke="#30363D" stroke-width="1" />
+    <text x="289" y="83" fill="#00F5D4" font-family="{FONT_MONO}" font-size="13" font-weight="700" text-anchor="middle">@DRJ-YDV</text>
+    <text x="866" y="86" fill="#8B949E" font-family="{FONT_SANS}" font-size="15.5" text-anchor="end">ABV-IIITM Gwalior  ·  B.Tech IT + MBA  ·  India</text>
 
-    <line x1="28" y1="120" x2="512" y2="120" stroke="#21262D" stroke-width="1" />
+    <line x1="34" y1="108" x2="866" y2="108" stroke="#21262D" stroke-width="1" />
 
-    <text x="28" y="150" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">BUILDING</text>
-    <text x="148" y="150" fill="#E6EDF3" font-family="{FONT_SANS}" font-size="13.5">Full-stack apps, AI tools &amp; web platforms</text>
+    <!-- Broad High-Contrast Rows -->
+    <circle class="dot-pulse" cx="40" cy="138" r="3.8" fill="#00F5D4" />
+    <text x="56" y="143" fill="#00F5D4" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">BUILDING</text>
+    <text x="206" y="143" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="17.5" font-weight="500">Full-stack web platforms, AI tools &amp; developer systems</text>
 
-    <text x="28" y="185" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">OPEN SOURCE</text>
-    <text x="148" y="185" fill="#E6EDF3" font-family="{FONT_SANS}" font-size="13.5">sktime · DeepLense · BossConsole · cutlass</text>
+    <circle class="dot-b" cx="40" cy="175" r="3.8" fill="#38BDF8" />
+    <text x="56" y="180" fill="#00F5D4" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">OPEN SOURCE</text>
+    <text x="206" y="180" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="17.5" font-weight="500">sktime · DeepLense · BossConsole · cutlass · rizin</text>
 
-    <text x="28" y="220" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">PREVIOUSLY</text>
-    <text x="148" y="220" fill="#E6EDF3" font-family="{FONT_SANS}" font-size="13.5">SDE Intern @ Bluestock Fintech (React UI)</text>
+    <circle class="dot-c" cx="40" cy="212" r="3.8" fill="#A78BFA" />
+    <text x="56" y="217" fill="#00F5D4" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">PREVIOUSLY</text>
+    <text x="206" y="217" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="17.5" font-weight="500">SDE Intern @ Bluestock Fintech (React UI &amp; Optimization)</text>
 
-    <text x="28" y="252" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">REACH ME</text>
-    <text x="148" y="252" fill="#A5D6FF" font-family="{FONT_SANS}" font-size="13.5">drjofficial18@gmail.com</text>
+    <circle class="dot-d" cx="40" cy="249" r="3.8" fill="#34D399" />
+    <text x="56" y="254" fill="#00F5D4" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">REACH ME</text>
+    <text x="206" y="254" fill="#A5D6FF" font-family="{FONT_SANS}" font-size="17.5" font-weight="600">drjofficial18@gmail.com</text>
 
-    <rect x="1" y="274" width="{w - 2}" height="45" fill="#161B22" fill-opacity="0.92" />
-    <line x1="1" y1="274" x2="{w - 1}" y2="274" stroke="#21262D" stroke-width="1" />
-    <text x="28" y="301" fill="#00F5D4" font-family="{FONT_MONO}" font-size="12" font-weight="700">$</text>
-    <text x="42" y="301" fill="#8B949E" font-family="{FONT_MONO}" font-size="11.5">focus: Web Architecture · Applied AI · Open Source</text>
+    <!-- Animated Command Prompt Footer -->
+    <rect x="1" y="272" width="{w - 2}" height="47" fill="#161B22" fill-opacity="0.94" />
+    <line x1="1" y1="272" x2="{w - 1}" y2="272" stroke="#21262D" stroke-width="1" />
+    <text x="34" y="301" fill="#00F5D4" font-family="{FONT_MONO}" font-size="14" font-weight="700">$</text>
+    <text x="52" y="301" fill="#CBD5E1" font-family="{FONT_MONO}" font-size="13.5">focus --areas "Web Architecture · Applied AI · Open Source"</text>
+    <rect class="cursor" x="556" y="288" width="9" height="16" rx="1.5" fill="#00F5D4" />
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="16" stroke="#30363D" stroke-width="1.5" />
-  <rect x="30" y="1" width="480" height="2" rx="1" fill="url(#whoTopBar)" />
+  <rect x="40" y="1" width="820" height="2" rx="1" fill="url(#whoTopBar)" />
+  <rect class="sweep" x="0" y="1" width="220" height="2.5" rx="1.25" fill="url(#whoBeam)" />
 </svg>"""
 
 
 def render_sysinfo() -> str:
-    w, h = 540, 320
+    w, h = 900, 320
     return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes sysPulse {{ 0%, 100% {{ opacity: 0.45; }} 50% {{ opacity: 1; }} }}
+    @keyframes sysBlink {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
+    @keyframes sysGlow {{ 0%, 100% {{ opacity: 0.7; }} 50% {{ opacity: 1; }} }}
+    @keyframes sysSweep {{ 0% {{ transform: translateX(-260px); opacity: 0; }} 20% {{ opacity: 0.9; }} 80% {{ opacity: 0.9; }} 100% {{ transform: translateX(920px); opacity: 0; }} }}
+    .dot-pulse {{ animation: sysPulse 2.4s ease-in-out infinite; }}
+    .dot-b {{ animation: sysPulse 3s ease-in-out 0.4s infinite; }}
+    .dot-c {{ animation: sysPulse 3s ease-in-out 0.9s infinite; }}
+    .dot-d {{ animation: sysPulse 3s ease-in-out 1.4s infinite; }}
+    .cursor {{ animation: sysBlink 1.1s steps(1, end) infinite; }}
+    .glow {{ animation: sysGlow 5s ease-in-out 1s infinite; }}
+    .sweep {{ animation: sysSweep 6.2s ease-in-out 1.5s infinite; }}
+  </style>
 {svg_shell_defs("sys", w, h, "#38BDF8", "#A78BFA")}
+  <defs>
+    <linearGradient id="sysBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </linearGradient>
+  </defs>
   <g clip-path="url(#sysClip)">
     <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="16" fill="url(#sysBg)" />
     <rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#sysDots)" />
-    <rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#sysGlow)" />
+    <rect class="glow" x="1" y="1" width="{w - 2}" height="{h - 2}" fill="url(#sysGlow)" />
 
-    <rect x="1" y="1" width="{w - 2}" height="40" fill="#161B22" fill-opacity="0.9" />
-    <line x1="1" y1="41" x2="{w - 1}" y2="41" stroke="#21262D" stroke-width="1" />
-    <circle cx="22" cy="21" r="4.5" fill="#FF5F56" />
-    <circle cx="38" cy="21" r="4.5" fill="#FFBD2E" />
-    <circle cx="54" cy="21" r="4.5" fill="#27C93F" />
-    <text x="74" y="25" fill="#8B949E" font-family="{FONT_MONO}" font-size="11.5">~/DRJ-YDV/sysinfo</text>
+    <!-- Window Title Bar -->
+    <rect x="1" y="1" width="{w - 2}" height="44" fill="#161B22" fill-opacity="0.92" />
+    <line x1="1" y1="45" x2="{w - 1}" y2="45" stroke="#21262D" stroke-width="1" />
+    <circle cx="26" cy="23" r="5" fill="#FF5F56" />
+    <circle cx="44" cy="23" r="5" fill="#FFBD2E" />
+    <circle cx="62" cy="23" r="5" fill="#27C93F" />
+    <text x="84" y="27.5" fill="#8B949E" font-family="{FONT_MONO}" font-size="13">~/DRJ-YDV/sysinfo</text>
 
-    <rect x="404" y="10" width="116" height="22" rx="11" fill="#38BDF8" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
-    <circle cx="418" cy="21" r="3.5" fill="#38BDF8" />
-    <text x="428" y="25" fill="#38BDF8" font-family="{FONT_MONO}" font-size="10" font-weight="600" letter-spacing="0.5">ENV READY</text>
+    <rect x="740" y="11" width="132" height="24" rx="12" fill="#38BDF8" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+    <circle class="dot-pulse" cx="758" cy="23" r="4" fill="#38BDF8" />
+    <text x="770" y="27" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.7">ENV READY</text>
 
-    <text x="28" y="79" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="22" font-weight="700">Runtime &amp; Stack</text>
-    <rect x="228" y="60" width="118" height="23" rx="6" fill="#1F2937" stroke="#30363D" stroke-width="1" />
-    <text x="287" y="75.5" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="600" text-anchor="middle">MERN + TS + AI</text>
-    <text x="28" y="103" fill="#8B949E" font-family="{FONT_SANS}" font-size="13">VS Code · Git · Playwright · Linux / Windows 11</text>
+    <!-- Header Row -->
+    <text x="34" y="88" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="27" font-weight="800">Runtime &amp; Stack</text>
+    <rect x="268" y="65" width="142" height="27" rx="7" fill="#1F2937" stroke="#30363D" stroke-width="1" />
+    <text x="339" y="83" fill="#38BDF8" font-family="{FONT_MONO}" font-size="13" font-weight="700" text-anchor="middle">MERN + TS + AI</text>
+    <text x="866" y="86" fill="#8B949E" font-family="{FONT_SANS}" font-size="15.5" text-anchor="end">VS Code · Git · Playwright · Linux / Windows 11</text>
 
-    <line x1="28" y1="120" x2="512" y2="120" stroke="#21262D" stroke-width="1" />
+    <line x1="34" y1="108" x2="866" y2="108" stroke="#21262D" stroke-width="1" />
 
-    <text x="28" y="150" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">LANGUAGES</text>
-    <text x="148" y="150" fill="#E6EDF3" font-family="{FONT_SANS}" font-size="13.5">C/C++ · TypeScript · JavaScript · Python · SQL</text>
+    <!-- Broad High-Contrast Rows -->
+    <circle class="dot-pulse" cx="40" cy="138" r="3.8" fill="#38BDF8" />
+    <text x="56" y="143" fill="#38BDF8" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">LANGUAGES</text>
+    <text x="206" y="143" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="17.5" font-weight="500">C / C++  ·  TypeScript  ·  JavaScript  ·  Python  ·  SQL</text>
 
-    <text x="28" y="185" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">FRONTEND</text>
-    <text x="148" y="185" fill="#E6EDF3" font-family="{FONT_SANS}" font-size="13.5">React · TanStack Start · Tailwind · Zustand</text>
+    <circle class="dot-b" cx="40" cy="175" r="3.8" fill="#00F5D4" />
+    <text x="56" y="180" fill="#38BDF8" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">FRONTEND</text>
+    <text x="206" y="180" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="17.5" font-weight="500">React.js  ·  TanStack Start  ·  Tailwind CSS  ·  Zustand</text>
 
-    <text x="28" y="220" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">BACKEND</text>
-    <text x="148" y="220" fill="#E6EDF3" font-family="{FONT_SANS}" font-size="13.5">Node.js · Express · MongoDB · MySQL · Socket.io</text>
+    <circle class="dot-c" cx="40" cy="212" r="3.8" fill="#A78BFA" />
+    <text x="56" y="217" fill="#38BDF8" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">BACKEND</text>
+    <text x="206" y="217" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="17.5" font-weight="500">Node.js  ·  Express.js  ·  MongoDB  ·  MySQL  ·  Socket.io</text>
 
-    <text x="28" y="252" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">AI &amp; TOOLS</text>
-    <text x="148" y="252" fill="#E6EDF3" font-family="{FONT_SANS}" font-size="13.5">Gemini AI · Puter.js · OCR · GitHub Actions</text>
+    <circle class="dot-d" cx="40" cy="249" r="3.8" fill="#FBBF24" />
+    <text x="56" y="254" fill="#38BDF8" font-family="{FONT_MONO}" font-size="13" font-weight="700" letter-spacing="0.9">AI &amp; TOOLS</text>
+    <text x="206" y="254" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="17.5" font-weight="500">Gemini API  ·  Puter.js  ·  Tesseract OCR  ·  GitHub Actions</text>
 
-    <rect x="1" y="274" width="{w - 2}" height="45" fill="#161B22" fill-opacity="0.92" />
-    <line x1="1" y1="274" x2="{w - 1}" y2="274" stroke="#21262D" stroke-width="1" />
-    <text x="28" y="301" fill="#38BDF8" font-family="{FONT_MONO}" font-size="12" font-weight="700">$</text>
-    <text x="42" y="301" fill="#8B949E" font-family="{FONT_MONO}" font-size="11.5">deploy: Vercel &amp; Render  ·  test: Playwright</text>
+    <!-- Animated Command Prompt Footer -->
+    <rect x="1" y="272" width="{w - 2}" height="47" fill="#161B22" fill-opacity="0.94" />
+    <line x1="1" y1="272" x2="{w - 1}" y2="272" stroke="#21262D" stroke-width="1" />
+    <text x="34" y="301" fill="#38BDF8" font-family="{FONT_MONO}" font-size="14" font-weight="700">$</text>
+    <text x="52" y="301" fill="#CBD5E1" font-family="{FONT_MONO}" font-size="13.5">deploy --targets "Vercel &amp; Render" --test "Playwright"</text>
+    <rect class="cursor" x="522" y="288" width="9" height="16" rx="1.5" fill="#38BDF8" />
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="16" stroke="#30363D" stroke-width="1.5" />
-  <rect x="30" y="1" width="480" height="2" rx="1" fill="url(#sysTopBar)" />
+  <rect x="40" y="1" width="820" height="2" rx="1" fill="url(#sysTopBar)" />
+  <rect class="sweep" x="0" y="1" width="220" height="2.5" rx="1.25" fill="url(#sysBeam)" />
 </svg>"""
 
 
@@ -628,8 +612,8 @@ def main() -> None:
     DATA_CACHE_PATH.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
 
     outputs = {
-        ASSETS_DIR / "whoami.svg": render_whoami(),
-        ASSETS_DIR / "sysinfo.svg": render_sysinfo(),
+        ASSETS_DIR / "whoami-panel.svg": render_whoami(),
+        ASSETS_DIR / "sysinfo-panel.svg": render_sysinfo(),
         ASSETS_DIR / "github-stats.svg": render_github_stats(gh),
         ASSETS_DIR / "top-langs.svg": render_top_langs(gh),
         ASSETS_DIR / "activity-graph.svg": render_activity_graph(gh),

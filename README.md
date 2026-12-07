@@ -26,10 +26,15 @@
 
 <br />
 
-<!-- Terminal Snapshot & Runtime Stack Cards -->
+<!-- Terminal Snapshot & Runtime Stack Panels -->
 <div align="center">
-  <img src="./assets/whoami.svg" width="49%" alt="Dheeraj Yadav Developer Snapshot" />
-  <img src="./assets/sysinfo.svg" width="49%" alt="Dheeraj Yadav Runtime and Tech Stack" />
+  <img src="./assets/whoami-panel.svg" width="100%" alt="Dheeraj Yadav Developer Snapshot" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/sysinfo-panel.svg" width="100%" alt="Dheeraj Yadav Runtime and Tech Stack" />
 </div>
 
 ---
