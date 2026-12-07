@@ -12,8 +12,8 @@
 
 <!-- Social & Profile Badges -->
 <div align="center">
-  <a href="mailto:drjofficial@gmail.com">
-    <img src="https://img.shields.io/badge/Email-drjofficial%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:drjofficial18@gmail.com">
+    <img src="https://img.shields.io/badge/Email-drjofficial18%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/DRJ-YDV?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-17_Repos-00F5D4?style=for-the-badge&logo=github&logoColor=090d16" />
@@ -29,13 +29,13 @@
     <td width="58%" valign="top">
       <h3>⚡ <code>whoami</code> — Engineering Snapshot</h3>
       <p>
-        Hi, I'm <b>Dheeraj Yadav</b> — a B.Tech IT (IMG) undergraduate at <b>ABV-IIITM Gwalior</b> passionate about building production-ready web platforms, applied AI workflows, and open-source software.
+        Hi, I'm <b>Dheeraj Yadav</b> — a B.Tech IT + MBA undergraduate at <b>ABV-IIITM Gwalior</b> passionate about building production-ready web platforms, applied AI workflows, and open-source software.
       </p>
       <ul>
-        <li>🔭 <b>Building:</b> Full-stack apps with React, TypeScript, Node.js & Gemini AI</li>
-        <li>🛠️ <b>Open Source:</b> Active contributor to <code>sktime</code> & <code>rizinorg/rizin</code></li>
+        <li>🔭 <b>Building:</b> Full-stack apps with React, TypeScript, Node.js </li>
+        <li>🛠️ <b>Open Source:</b> Active contributor to <code>sktime</code> & <code>ML4SCI/DeepLense-AI-Scientist</code></li>
         <li>🧠 <b>Core Strength:</b> Data Structures, Algorithms & OOPS in C++</li>
-        <li>📫 <b>Reach me:</b> <a href="mailto:drjofficial@gmail.com">drjofficial@gmail.com</a></li>
+        <li>📫 <b>Reach me:</b> <a href="mailto:drjofficial18@gmail.com">drjofficial18@gmail.com</a></li>
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
