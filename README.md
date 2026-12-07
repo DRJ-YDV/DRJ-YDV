@@ -6,12 +6,18 @@
 <!-- Typing Terminal Intro -->
 <div align="center">
   <a href="https://github.com/DRJ-YDV">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=760&lines=%3E+B.Tech+IT+(IMG)+%40+ABV-IIITM+Gwalior;%3E+Architecting+React%2C+Node.js+%26+LLM+Web+Apps;%3E+Contributing+to+sktime+%26+rizinorg%2Frizin;%3E+Solving+DSA+%26+Systems+Problems+in+C%2B%2B" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=760&lines=%3E+B.Tech+IT+%2B+MBA+%40+ABV-IIITM+Gwalior;%3E+Architecting+React%2C+Node.js+%26+LLM+Web+Apps;%3E+Contributing+to+sktime+%26+DeepLense-AI-Scientist;%3E+Solving+DSA+%26+Systems+Problems+in+C%2B%2B" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- Social & Profile Badges -->
 <div align="center">
+  <a href="https://www.linkedin.com/in/dheeraj-yadav-21755b322/">
+    <img src="https://img.shields.io/badge/LinkedIn-Dheeraj_Yadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/Drj_Ydv/">
+    <img src="https://img.shields.io/badge/LeetCode-Drj__Ydv-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
   <a href="mailto:drjofficial18@gmail.com">
     <img src="https://img.shields.io/badge/Email-drjofficial18%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -23,23 +29,45 @@
 
 <br />
 
-<!-- Two-Column About Section (Replaces the plain YAML block) -->
+<!-- Two-Column About & LeetCode Snapshot -->
 <table>
   <tr>
     <td width="58%" valign="top">
       <h3>⚡ <code>whoami</code> — Engineering Snapshot</h3>
       <p>
-        Hi, I'm <b>Dheeraj Yadav</b> — a B.Tech IT + MBA undergraduate at <b>ABV-IIITM Gwalior</b> passionate about building production-ready web platforms, applied AI workflows, and open-source software.
+        Hi, I'm <b>Dheeraj Yadav</b> — a <b>B.Tech IT + MBA</b> undergraduate at <b>ABV-IIITM Gwalior</b> passionate about building production-ready web platforms, applied AI workflows, and open-source software.
       </p>
-      <ul>
-        <li>🔭 <b>Building:</b> Full-stack apps with React, TypeScript, Node.js </li>
-        <li>🛠️ <b>Open Source:</b> Active contributor to <code>sktime</code> & <code>ML4SCI/DeepLense-AI-Scientist</code></li>
-        <li>🧠 <b>Core Strength:</b> Data Structures, Algorithms & OOPS in C++</li>
-        <li>📫 <b>Reach me:</b> <a href="mailto:drjofficial18@gmail.com">drjofficial18@gmail.com</a></li>
-      </ul>
+      <table>
+        <tr>
+          <td><b>Degree</b></td>
+          <td>B.Tech IT + MBA · ABV-IIITM Gwalior</td>
+        </tr>
+        <tr>
+          <td><b>Building</b></td>
+          <td>Full-stack apps with React, TypeScript & Node.js</td>
+        </tr>
+        <tr>
+          <td><b>Open Source</b></td>
+          <td><code>sktime</code> &amp; <code>ML4SCI/DeepLense-AI-Scientist</code></td>
+        </tr>
+        <tr>
+          <td><b>Core Strength</b></td>
+          <td>Data Structures, Algorithms &amp; OOPS in C++</td>
+        </tr>
+        <tr>
+          <td><b>Profiles</b></td>
+          <td>
+            <a href="https://www.linkedin.com/in/dheeraj-yadav-21755b322/">LinkedIn</a> ·
+            <a href="https://leetcode.com/u/Drj_Ydv/">LeetCode</a> ·
+            <a href="mailto:drjofficial18@gmail.com">drjofficial18@gmail.com</a>
+          </td>
+        </tr>
+      </table>
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding Animation" />
+      <a href="https://leetcode.com/u/Drj_Ydv/">
+        <img src="https://leetcard.jacoblin.cool/Drj_Ydv?theme=tokyo-night&font=JetBrains%20Mono&ext=heatmap" width="100%" alt="Drj_Ydv LeetCode Stats" />
+      </a>
     </td>
   </tr>
 </table>
