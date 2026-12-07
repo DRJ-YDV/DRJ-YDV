@@ -232,12 +232,8 @@ def svg_shell_defs(uid: str, width: int, height: int, accent_a: str = "#00F5D4",
   </defs>"""
 
 
-def render_hero_banner(gh: dict[str, Any]) -> str:
+def render_hero_banner() -> str:
     w, h = 1200, 260
-    contribs = gh["total_contributions"]
-    merged = gh["merged_prs"]
-    repos = gh["public_repos"]
-    longest = gh["longest_streak"]
 
     return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg">
 {svg_shell_defs("hero", w, h, "#00F5D4", "#818CF8")}
@@ -267,28 +263,28 @@ def render_hero_banner(gh: dict[str, Any]) -> str:
       TypeScript · React · Node.js · C++ · Python  |  ABV-IIITM Gwalior
     </text>
 
-    <!-- Right-Side Engineering Highlights -->
+    <!-- Right-Side Evergreen Engineering Pillars -->
     <rect x="792" y="33" width="366" height="58" rx="11" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1" />
     <rect x="792" y="33" width="4" height="58" rx="2" fill="#00F5D4" />
     <text x="812" y="56" fill="#00F5D4" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">SHIPPING CODE</text>
-    <text x="812" y="78" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15.5" font-weight="700">MERN, TypeScript &amp; AI Apps  <tspan fill="#8B949E" font-size="13" font-weight="500">·  {repos} Repos</tspan></text>
+    <text x="812" y="78" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15.5" font-weight="700">MERN, TypeScript &amp; AI Apps</text>
 
     <rect x="792" y="102" width="366" height="58" rx="11" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1" />
     <rect x="792" y="102" width="4" height="58" rx="2" fill="#A78BFA" />
     <text x="812" y="125" fill="#A78BFA" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">OPEN SOURCE</text>
-    <text x="812" y="147" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15.5" font-weight="700">{merged} Merged Upstream PRs  <tspan fill="#8B949E" font-size="13" font-weight="500">·  sktime, DeepLense</tspan></text>
+    <text x="812" y="147" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15.5" font-weight="700">sktime · DeepLense · cutlass · rizin</text>
 
     <rect x="792" y="171" width="366" height="58" rx="11" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1" />
     <rect x="792" y="171" width="4" height="58" rx="2" fill="#38BDF8" />
-    <text x="812" y="194" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">GITHUB ACTIVITY</text>
-    <text x="812" y="216" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15.5" font-weight="700">{contribs} Contributions (1Y)  <tspan fill="#8B949E" font-size="13" font-weight="500">·  {longest}d Best Streak</tspan></text>
+    <text x="812" y="194" fill="#38BDF8" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8">CORE FOCUS</text>
+    <text x="812" y="216" fill="#F0F6FC" font-family="{FONT_SANS}" font-size="15.5" font-weight="700">Web Systems, ML Tooling &amp; C++</text>
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="16" stroke="#30363D" stroke-width="1.5" />
   <rect x="40" y="1" width="{w - 80}" height="2.5" rx="1.25" fill="url(#heroTopBar)" />
 </svg>"""
 
 
-def render_whoami(gh: dict[str, Any]) -> str:
+def render_whoami() -> str:
     w, h = 540, 320
     return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg">
 {svg_shell_defs("who", w, h, "#00F5D4", "#38BDF8")}
@@ -330,7 +326,7 @@ def render_whoami(gh: dict[str, Any]) -> str:
     <rect x="1" y="274" width="{w - 2}" height="45" fill="#161B22" fill-opacity="0.92" />
     <line x1="1" y1="274" x2="{w - 1}" y2="274" stroke="#21262D" stroke-width="1" />
     <text x="28" y="301" fill="#00F5D4" font-family="{FONT_MONO}" font-size="12" font-weight="700">$</text>
-    <text x="42" y="301" fill="#8B949E" font-family="{FONT_MONO}" font-size="11.5">repos: {gh["public_repos"]}  ·  527+ commits &amp; PRs in the last year</text>
+    <text x="42" y="301" fill="#8B949E" font-family="{FONT_MONO}" font-size="11.5">focus: Web Architecture · Applied AI · Open Source</text>
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="16" stroke="#30363D" stroke-width="1.5" />
   <rect x="30" y="1" width="480" height="2" rx="1" fill="url(#whoTopBar)" />
@@ -424,8 +420,8 @@ def render_github_stats(gh: dict[str, Any]) -> str:
       <text x="342" y="112" fill="#F0F6FC" font-weight="700" text-anchor="end">{commits}</text>
 
       <circle cx="34" cy="139" r="3.5" fill="#A78BFA" />
-      <text x="48" y="143" fill="#8B949E">Pull Requests (Merged OSS / All)</text>
-      <text x="342" y="143" fill="#F0F6FC" font-weight="700" text-anchor="end">{merged} / {prs}</text>
+      <text x="48" y="143" fill="#8B949E">Pull Requests</text>
+      <text x="342" y="143" fill="#F0F6FC" font-weight="700" text-anchor="end">{prs}</text>
 
       <circle cx="34" cy="170" r="3.5" fill="#FBBF24" />
       <text x="48" y="174" fill="#8B949E">Public Repositories</text>
@@ -608,8 +604,8 @@ def main() -> None:
     DATA_CACHE_PATH.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
 
     outputs = {
-        ASSETS_DIR / "hero-banner.svg": render_hero_banner(gh),
-        ASSETS_DIR / "whoami.svg": render_whoami(gh),
+        ASSETS_DIR / "hero-banner.svg": render_hero_banner(),
+        ASSETS_DIR / "whoami.svg": render_whoami(),
         ASSETS_DIR / "sysinfo.svg": render_sysinfo(),
         ASSETS_DIR / "github-stats.svg": render_github_stats(gh),
         ASSETS_DIR / "top-langs.svg": render_top_langs(gh),

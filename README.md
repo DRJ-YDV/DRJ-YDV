@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Email-drjofficial18%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/DRJ-YDV?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-19_Public-00F5D4?style=for-the-badge&logo=github&logoColor=090D16" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-Explore_Code-00F5D4?style=for-the-badge&logo=github&logoColor=090D16" alt="Repositories" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=DRJ-YDV&style=for-the-badge&color=0F3460&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
@@ -93,16 +93,22 @@
 
 ---
 
-### 🌐 Open-Source Contributions
+### 🌐 Open-Source Communities
 
-| Organization / Project | Engineering Focus | Pull Requests |
+| Organization / Project | Engineering Focus | Repository |
 | :--- | :--- | :--- |
-| **ML4SCI / DeepLense-AI-Scientist** | Agent validation & Torch backend class resolution | [`#85`](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/85) · [`#121`](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/121) *(Merged)* |
-| **sktime / sktime** | Forecaster probabilistic consistency (`HistogramQPD`), vectorization & missing-value fixes | [`#12068`](https://github.com/sktime/sktime/pull/12068) *(Merged)* · [`#12055`](https://github.com/sktime/sktime/pull/12055) · [`#12081`](https://github.com/sktime/sktime/pull/12081) · [`#12104`](https://github.com/sktime/sktime/pull/12104) |
-| **risa-labs-inc / BossConsole** | Active search cancellation on query clear | [`#718`](https://github.com/risa-labs-inc/BossConsole/pull/718) *(Merged)* |
-| **NVIDIA / cutlass** | Validation & profiler fixes in high-performance linear algebra DSL | [`#3546`](https://github.com/NVIDIA/cutlass/pull/3546) · [`#3547`](https://github.com/NVIDIA/cutlass/pull/3547) |
-| **rizinorg / rizin** | Memory safety (`objc_type_toc` / `classdump_java`) & IL bounds fixes | [`#7295`](https://github.com/rizinorg/rizin/pull/7295) · [`#6669`](https://github.com/rizinorg/rizin/pull/6669) · [`#6670`](https://github.com/rizinorg/rizin/pull/6670) |
-| **FOSSASIA / visdom & eventyay** | Hugging Face & Lightning logger integrations, i18n & permission fixes | [`visdom#2191`](https://github.com/fossasia/visdom/pull/2191) · [`visdom#2204`](https://github.com/fossasia/visdom/pull/2204) · [`visdom#2214`](https://github.com/fossasia/visdom/pull/2214) |
+| **sktime** | Time-series forecasting consistency, vectorization &amp; edge-case fixes | [sktime/sktime](https://github.com/sktime/sktime) |
+| **ML4SCI / DeepLense** | Multi-agent scientific workflow orchestration &amp; PyTorch backend validation | [ML4SCI/DeepLense-AI-Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist) |
+| **risa-labs-inc / BossConsole** | Agent operator console UX &amp; search lifecycle handling | [risa-labs-inc/BossConsole](https://github.com/risa-labs-inc/BossConsole) |
+| **NVIDIA / cutlass** | High-performance linear algebra DSL validation &amp; profiler tooling | [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) |
+| **rizinorg / rizin** | Reverse-engineering framework memory safety &amp; IL bounds handling | [rizinorg/rizin](https://github.com/rizinorg/rizin) |
+| **FOSSASIA / visdom &amp; eventyay** | ML experiment logging integrations &amp; web platform improvements | [fossasia/visdom](https://github.com/fossasia/visdom) · [fossasia/eventyay](https://github.com/fossasia/eventyay) |
+
+<div align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+author%3ADRJ-YDV">
+    <img src="https://img.shields.io/badge/View_Live_Pull_Requests-GitHub-00F5D4?style=flat-square&logo=github&logoColor=090D16" alt="View Live Pull Requests" />
+  </a>
+</div>
 
 ---
 

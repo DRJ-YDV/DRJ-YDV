@@ -62,7 +62,7 @@
     <rect x="1" y="274" width="538" height="45" fill="#161B22" fill-opacity="0.92" />
     <line x1="1" y1="274" x2="539" y2="274" stroke="#21262D" stroke-width="1" />
     <text x="28" y="301" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">$</text>
-    <text x="42" y="301" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">repos: 19  ·  527+ commits &amp; PRs in the last year</text>
+    <text x="42" y="301" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">focus: Web Architecture · Applied AI · Open Source</text>
   </g>
   <rect x="1" y="1" width="538" height="318" rx="16" stroke="#30363D" stroke-width="1.5" />
   <rect x="30" y="1" width="480" height="2" rx="1" fill="url(#whoTopBar)" />
