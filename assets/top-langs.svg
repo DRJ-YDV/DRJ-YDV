@@ -1,0 +1,67 @@
+<svg width="540" height="240" viewBox="0 0 540 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="langsBg" x1="0" y1="0" x2="540" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="langsGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(442 38) rotate(140) scale(297 168)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="langsTopBar" x1="20" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#A78BFA" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="langsDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.42" />
+    </pattern>
+    <clipPath id="langsClip">
+      <rect x="1" y="1" width="538" height="238" rx="16" />
+    </clipPath>
+  </defs>
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="26" y="70" width="488" height="12" rx="6" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#langsClip)">
+    <rect x="1" y="1" width="538" height="238" rx="16" fill="url(#langsBg)" />
+    <rect x="1" y="1" width="538" height="238" fill="url(#langsDots)" />
+    <rect x="1" y="1" width="538" height="238" fill="url(#langsGlow)" />
+
+    <text x="26" y="36" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Most Used Languages</text>
+    <text x="514" y="36" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" text-anchor="end">8 Original Repos</text>
+    <line x1="26" y1="50" x2="514" y2="50" stroke="#21262D" stroke-width="1" />
+
+    <rect x="26" y="70" width="488" height="12" rx="6" fill="#1F2937" />
+    <g clip-path="url(#langBarClip)">
+      <rect x="26.0" y="70" width="318.8" height="12" fill="#3178C6" /><rect x="344.8" y="70" width="80.2" height="12" fill="#F7DF1E" /><rect x="425.0" y="70" width="42.4" height="12" fill="#8B5CF6" /><rect x="467.4" y="70" width="41.5" height="12" fill="#F34B7D" /><rect x="508.9" y="70" width="4.0" height="12" fill="#e34c26" /><rect x="512.9" y="70" width="1.1" height="12" fill="#3572A5" />
+    </g>
+
+    <circle cx="32" cy="110" r="5" fill="#3178C6" />
+    <text x="46" y="114" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
+    <text x="254" y="114" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="end">65.3%</text>
+    <circle cx="284" cy="110" r="5" fill="#F7DF1E" />
+    <text x="298" y="114" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">JavaScript</text>
+    <text x="506" y="114" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="end">16.4%</text>
+    <circle cx="32" cy="148" r="5" fill="#8B5CF6" />
+    <text x="46" y="152" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">CSS</text>
+    <text x="254" y="152" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="end">8.7%</text>
+    <circle cx="284" cy="148" r="5" fill="#F34B7D" />
+    <text x="298" y="152" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">C++</text>
+    <text x="506" y="152" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="end">8.5%</text>
+    <circle cx="32" cy="186" r="5" fill="#e34c26" />
+    <text x="46" y="190" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">HTML</text>
+    <text x="254" y="190" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="end">0.8%</text>
+    <circle cx="284" cy="186" r="5" fill="#3572A5" />
+    <text x="298" y="190" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Python</text>
+    <text x="506" y="190" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="end">0.2%</text>
+  </g>
+  <rect x="1" y="1" width="538" height="238" rx="16" stroke="#30363D" stroke-width="1.5" />
+  <rect x="30" y="1" width="480" height="2" rx="1" fill="url(#langsTopBar)" />
+</svg>
