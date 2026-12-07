@@ -190,3 +190,9 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,55:0f3460,100:090d16&height=115&section=footer" width="100%" />
 </div>
+<!-- Borderless Side-by-Side Profile & Runtime Cards -->
+<div align="center">
+  <img src="./whoami.svg" width="48%" alt="Dheeraj Yadav Developer Profile" />
+  &nbsp;
+  <img src="./sysinfo.svg" width="48%" alt="Dheeraj Yadav Runtime and Workflow" />
+</div>
