@@ -44,10 +44,6 @@
     ],
     "daily_35": [
       {
-        "date": "2026-11-11",
-        "contributionCount": 2
-      },
-      {
         "date": "2026-11-12",
         "contributionCount": 5
       },
@@ -182,6 +178,10 @@
       {
         "date": "2026-12-15",
         "contributionCount": 3
+      },
+      {
+        "date": "2026-12-16",
+        "contributionCount": 0
       }
     ]
   }
