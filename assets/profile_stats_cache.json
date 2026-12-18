@@ -2,10 +2,10 @@
   "github": {
     "public_repos": 20,
     "followers": 1,
-    "total_contributions": 588,
-    "total_commits": 526,
-    "total_prs": 30,
-    "merged_prs": 11,
+    "total_contributions": 593,
+    "total_commits": 530,
+    "total_prs": 31,
+    "merged_prs": 12,
     "total_issues": 14,
     "current_streak": 17,
     "longest_streak": 21,
@@ -23,7 +23,7 @@
       },
       {
         "name": "C++",
-        "bytes": 135998,
+        "bytes": 137425,
         "color": "#F34B7D"
       },
       {
@@ -43,10 +43,6 @@
       }
     ],
     "daily_35": [
-      {
-        "date": "2026-11-13",
-        "contributionCount": 2
-      },
       {
         "date": "2026-11-14",
         "contributionCount": 6
@@ -177,11 +173,15 @@
       },
       {
         "date": "2026-12-16",
-        "contributionCount": 3
+        "contributionCount": 4
       },
       {
         "date": "2026-12-17",
-        "contributionCount": 10
+        "contributionCount": 14
+      },
+      {
+        "date": "2026-12-18",
+        "contributionCount": 0
       }
     ]
   }
