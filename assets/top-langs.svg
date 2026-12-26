@@ -40,7 +40,7 @@
 
     <rect x="26" y="70" width="488" height="12" rx="6" fill="#1F2937" />
     <g clip-path="url(#langBarClip)">
-      <rect x="26.0" y="70" width="280.1" height="12" fill="#3178C6" /><rect x="306.1" y="70" width="126.9" height="12" fill="#F7DF1E" /><rect x="433.0" y="70" width="39.0" height="12" fill="#F34B7D" /><rect x="472.0" y="70" width="37.2" height="12" fill="#8B5CF6" /><rect x="509.3" y="70" width="3.8" height="12" fill="#e34c26" /><rect x="513.1" y="70" width="0.9" height="12" fill="#3572A5" />
+      <rect x="26.0" y="70" width="280.1" height="12" fill="#3178C6" /><rect x="306.1" y="70" width="126.8" height="12" fill="#F7DF1E" /><rect x="432.9" y="70" width="39.1" height="12" fill="#F34B7D" /><rect x="472.0" y="70" width="37.2" height="12" fill="#8B5CF6" /><rect x="509.3" y="70" width="3.8" height="12" fill="#e34c26" /><rect x="513.1" y="70" width="0.9" height="12" fill="#3572A5" />
     </g>
 
     <circle cx="32" cy="110" r="5" fill="#3178C6" />
