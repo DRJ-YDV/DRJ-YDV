@@ -1,141 +1,137 @@
-<!-- Hero Banner (Self-Hosted) -->
 <div align="center">
-  <a href="https://github.com/DRJ-YDV">
-    <img src="./assets/hero-showcase.svg" width="100%" alt="DHEERAJ YADAV — Integrated B.Tech (IT) + MBA · ABV-IIITM Gwalior" />
-  </a>
+  <h1 align="center">Hey, I'm Dheeraj Yadav 👋</h1>
+  <h6>Full-Stack Developer · Integrated B.Tech (IT) + MBA @ ABV-IIITM Gwalior</h6>
 </div>
 
-<br />
-
-<!-- Social & Quick-Connect Strip -->
-<div align="center">
-  <a href="https://www.linkedin.com/in/dheeraj-yadav-21755b322/">
-    <img src="https://img.shields.io/badge/LinkedIn-Dheeraj_Yadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/dheeraj-yadav-21755b322/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Dheeraj%20Yadav-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyNCwtNzMxOSkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNDQsNzMzOSBMMTQwLDczMzkgTDE0MCw3MzMyLjAwMSBDMTQwLDczMzAuMDgxIDEzOS4xNTMsNzMyOS4wMSAxMzcuNjM0LDczMjkuMDEgQzEzNS45ODEsNzMyOS4wMSAxMzUsNzMzMC4xMjYgMTM1LDczMzIuMDAxIEwxMzUsNzMzOSBMMTMxLDczMzkgTDEzMSw3MzI2IEwxMzUsNzMyNiBMMTM1LDczMjcuNDYyIEMxMzUsNzMyNy40NjIgMTM2LjI1NSw3MzI1LjI2IDEzOS4wODMsNzMyNS4yNiBDMTQxLjkxMiw3MzI1LjI2IDE0NCw3MzI2Ljk4NiAxNDQsNzMzMC41NTggTDE0NCw3MzM5IEwxNDQsNzMzOSBaIE0xMjYuNDQyLDczMjMuOTIxIEMxMjUuMDkzLDczMjMuOTIxIDEyNCw3MzIyLjgxOSAxMjQsNzMyMS40NiBDMTI0LDczMjAuMTAyIDEyNS4wOTMsNzMxOSAxMjYuNDQyLDczMTkgQzEyNy43OSw3MzE5IDEyOC44ODMsNzMyMC4xMDIgMTI4Ljg4Myw3MzIxLjQ2IEMxMjguODg0LDczMjIuODE5IDEyNy43OSw3MzIzLjkyMSAxMjYuNDQyLDczMjMuOTIxIEwxMjYuNDQyLDczMjMuOTIxIFogTTEyNCw3MzM5IEwxMjksNzMzOSBMMTI5LDczMjYgTDEyNCw3MzI2IEwxMjQsNzMzOSBaIi8+PC9nPjwvc3ZnPg==" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/Drj_Ydv/">
+
+  <a href="https://github.com/DRJ-YDV" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-DRJ--YDV-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <a href="https://leetcode.com/u/Drj_Ydv/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-Drj__Ydv-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="mailto:drjofficial18@gmail.com">
+
+  <a href="mailto:drjofficial18@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-drjofficial18%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/DRJ-YDV?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore_Code-00F5D4?style=for-the-badge&logo=github&logoColor=090D16" alt="Repositories" />
+</p>
+
+## 🧑‍💻 About Me
+
+I'm a Full-Stack Developer pursuing an Integrated **B.Tech (IT) + MBA** at **ABV-IIITM Gwalior**, building full-stack web platforms, applied AI workspaces, and developer tools with **TypeScript**, **React**, **Node.js**, and **Python**.
+
+Previously an SDE Intern at **Bluestock Fintech**, where I focused on React UI engineering and frontend performance optimization.
+
+I enjoy shipping end-to-end products — from real-time messaging and interactive booking workflows to multimodal RAG systems — while actively contributing to open-source scientific, ML, and systems repositories.
+
+- 🏙️ Integrated **B.Tech (IT) + MBA** student at **ABV-IIITM Gwalior**, based in **India**.
+- 🔭 Building **AdaptiveLearn AI**, **CineBook**, and **Resumind**, plus practicing algorithms in **C++** ([DSA](https://github.com/DRJ-YDV/DSA)).
+- 💡 Focused on **Web Architecture**, **Applied AI (Multimodal & RAG)**, **Performance**, and **Open Source**.
+- 🌐 Contributing to [ML4SCI/DeepLense](https://github.com/ML4SCI/DeepLense-AI-Scientist), [sktime](https://github.com/sktime/sktime), [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass), [rizin](https://github.com/rizinorg/rizin), [FOSSASIA (visdom & eventyay)](https://github.com/fossasia/visdom), [HoloViz Panel](https://github.com/holoviz/panel), and [BossConsole](https://github.com/risa-labs-inc/BossConsole) — [view my PRs](https://github.com/pulls?q=is%3Apr+author%3ADRJ-YDV).
+
+## 🛠️ Tech Stack
+
+### Languages
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TanStack Start](https://img.shields.io/badge/TanStack%20Start-FF4154?style=flat-square&logo=tanstack&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square&logoColor=white)
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+### Database
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### AI & Tooling
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Puter.js AI](https://img.shields.io/badge/Puter.js%20AI-4F46E5?style=flat-square)
+![PDF.js](https://img.shields.io/badge/PDF.js-D93831?style=flat-square)
+![Tesseract.js OCR](https://img.shields.io/badge/Tesseract.js%20OCR-5C2D91?style=flat-square)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+
+### DevOps & Testing
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+## 🚀 Featured Project — AdaptiveLearn AI
+
+> Multimodal, course-grounded learning workspace that turns lecture videos, PDFs, and slide decks into concept maps, timestamped RAG tutoring, adaptive assessments, and study plans — built for the **2026 Multimodal AI Hackathon (Track D)**.
+
+| Layer | Stack |
+|---|---|
+| **Frontend** | React 19 · TypeScript · Vite · React Router |
+| **Backend** | Node.js · Express 5 · REST API |
+| **AI & RAG** | Gemini API (`gemini-2.5-flash` · `text-embedding-004`) · Local Vector Index |
+| **Parsing** | PDF.js · JSZip · Multer · Multimodal Video Windowing |
+| **Quality & Deploy** | Oxlint · RAGAS-Ready Benchmarks · Vercel |
+
+<p>
+  <a href="https://github.com/DRJ-YDV/AdaptiveLearn-AI">
+    <img src="https://img.shields.io/badge/Source%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="AdaptiveLearn AI Repository" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=DRJ-YDV&style=for-the-badge&color=0F3460&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
+  <a href="https://adaptive-learn-ai-op8i.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="AdaptiveLearn AI Live Demo" />
+  </a>
+</p>
 
-<br />
+### More Projects
 
-<!-- Terminal Snapshot & Runtime Stack Panels -->
-<div align="center">
-  <img src="./assets/whoami-panel.svg" width="100%" alt="Dheeraj Yadav Developer Snapshot" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/sysinfo-panel.svg" width="100%" alt="Dheeraj Yadav Runtime and Tech Stack" />
-</div>
-
----
-
-### 🚀 Featured Builds
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/DRJ-YDV/ai-resume-analyzer">Resumind — AI Resume Analyzer</a></h3>
-      <p>
-        Client-side PDF resume reviewer &amp; job matcher combining <b>Puter.js AI</b>, <b>Tesseract.js OCR</b>, and <b>Zustand</b> for fast ATS scoring, structural feedback, and live skill-gap insights.
-      </p>
-      <p>
-        <a href="https://ai-resume-analyzer-orpin-five.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-00F5D4?style=flat-square&logo=vercel&logoColor=090D16" alt="Live Demo" /></a>
-        <img src="https://img.shields.io/badge/React_/_TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="React TypeScript" />
-        <img src="https://img.shields.io/badge/Puter.js_AI-8E75B2?style=flat-square" alt="Puter.js AI" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/DRJ-YDV/Cinebook">CineBook — Cinema Booking Platform</a></h3>
-      <p>
-        Full-stack movie discovery and interactive seat-booking app powered by <b>TanStack Start</b>, <b>MongoDB</b>, and <b>TMDB APIs</b> with TTL server caching, seat holds, and Razorpay test checkout.
-      </p>
-      <p>
-        <a href="https://cinebook-mocha-one.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-00F5D4?style=flat-square&logo=vercel&logoColor=090D16" alt="Live Demo" /></a>
-        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-        <img src="https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square" alt="TanStack Start" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/DRJ-YDV/AdaptiveLearn-AI">AdaptiveLearn AI</a></h3>
-      <p>
-        Multimodal, course-grounded learning workspace indexing lecture videos, PDFs, and slides with <b>Gemini API</b> embeddings, timestamped RAG tutoring, adaptive quizzes, and study planning.
-      </p>
-      <p>
-        <a href="https://adaptive-learn-ai-op8i.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-00F5D4?style=flat-square&logo=vercel&logoColor=090D16" alt="Live Demo" /></a>
-        <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/DRJ-YDV/CONVO">CONVO</a> &amp; <a href="https://github.com/DRJ-YDV/DSA">C++ DSA</a></h3>
-      <p>
-        <b>CONVO:</b> Real-time MERN + <b>Socket.io</b> chat application with authentication, profile uploads, and custom themes.<br />
-        <b>DSA:</b> Structured C++ implementations across Graphs, DP, Trees, Tries, and algorithmic contests.
-      </p>
-      <p>
-        <a href="https://convo-ztrd.onrender.com"><img src="https://img.shields.io/badge/CONVO-Render-38BDF8?style=flat-square&logo=render&logoColor=090D16" alt="CONVO Live" /></a>
-        <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
-        <img src="https://img.shields.io/badge/C%2B%2B_DSA-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++ DSA" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🌐 Open-Source Communities
-
-| Organization / Project | Engineering Focus | Repository |
+| Project | Highlights | Links |
 | :--- | :--- | :--- |
-| **sktime** | Time-series forecasting consistency, vectorization &amp; edge-case fixes | [sktime/sktime](https://github.com/sktime/sktime) |
-| **ML4SCI / DeepLense** | Multi-agent scientific workflow orchestration &amp; PyTorch backend validation | [ML4SCI/DeepLense-AI-Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist) |
-| **risa-labs-inc / BossConsole** | Agent operator console UX &amp; search lifecycle handling | [risa-labs-inc/BossConsole](https://github.com/risa-labs-inc/BossConsole) |
-| **NVIDIA / cutlass** | High-performance linear algebra DSL validation &amp; profiler tooling | [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) |
-| **rizinorg / rizin** | Reverse-engineering framework memory safety &amp; IL bounds handling | [rizinorg/rizin](https://github.com/rizinorg/rizin) |
-| **FOSSASIA / visdom &amp; eventyay** | ML experiment logging integrations &amp; web platform improvements | [fossasia/visdom](https://github.com/fossasia/visdom) · [fossasia/eventyay](https://github.com/fossasia/eventyay) |
+| **CineBook** | Full-stack cinema booking platform with TMDB discovery, interactive seat holds, Razorpay test checkout, MongoDB & TanStack Start | [Repo](https://github.com/DRJ-YDV/Cinebook) · [Live](https://cinebook-mocha-one.vercel.app) |
+| **Resumind** | Client-side PDF resume analyzer & job matcher using React Router, TypeScript, Puter.js AI, PDF.js, Zustand & Playwright tests | [Repo](https://github.com/DRJ-YDV/ai-resume-analyzer) · [Live](https://ai-resume-analyzer-orpin-five.vercel.app/) |
+| **CONVO** | Real-time MERN + Socket.io chat app with JWT auth, Cloudinary profile uploads, Zustand state & custom themes | [Repo](https://github.com/DRJ-YDV/CONVO) · [Live](https://convo-ztrd.onrender.com) |
+| **DSA** | 150+ structured C++ Data Structures & Algorithms solutions across Graphs, DP, Trees, Tries & LeetCode contests | [Repo](https://github.com/DRJ-YDV/DSA) |
+
+## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+author%3ADRJ-YDV">
-    <img src="https://img.shields.io/badge/View_Live_Pull_Requests-GitHub-00F5D4?style=flat-square&logo=github&logoColor=090D16" alt="View Live Pull Requests" />
-  </a>
-</div>
 
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,ts,js,py,c,react,nodejs,express,tailwind,mongodb,mysql,vite,git,github,vscode,linux&perline=8" alt="Tech Stack Icons" />
-</div>
-
----
-
-### 📊 GitHub Telemetry & Contribution Pulse
-
-<div align="center">
-  <img src="./assets/github-stats.svg" width="49%" alt="DRJ-YDV GitHub Telemetry" />
-  <img src="./assets/top-langs.svg" width="49%" alt="DRJ-YDV Top Languages" />
-</div>
+<img src="https://streak-stats.demolab.com/?user=DRJ-YDV&theme=dark&hide_border=true" height="160" alt="DRJ-YDV GitHub Streak" />
 
 <br />
 
-<div align="center">
-  <img src="./assets/activity-graph.svg" width="100%" alt="DRJ-YDV Contribution Pulse" />
+<img src="./assets/github-stats.svg" width="49%" alt="DRJ-YDV GitHub Telemetry" />
+<img src="./assets/top-langs.svg" width="49%" alt="DRJ-YDV Top Languages" />
+
+<br />
+
+<img src="./assets/activity-graph.svg" width="100%" alt="DRJ-YDV Contribution Pulse" />
+
+<br />
+
+<img src="https://img.shields.io/github/followers/DRJ-YDV?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117" alt="Followers" />
+<img src="https://img.shields.io/github/stars/DRJ-YDV?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117" alt="Total Stars" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/DRJ-YDV&label=Public%20Repos&query=$.public_repos&style=for-the-badge&color=1a1b27&labelColor=0D1117&logo=github" alt="Public Repos" />
+<img src="https://komarev.com/ghpvc/?username=DRJ-YDV&style=for-the-badge&color=1a1b27&labelColor=0D1117&label=Profile+Views" alt="Profile Views" />
+
 </div>
 
 <br />
@@ -149,8 +145,4 @@
   </picture>
 </div>
 
-<br />
-
-<div align="center">
-  <sub>Auto-synced daily via GitHub Actions · <a href="https://github.com/DRJ-YDV">DRJ-YDV</a></sub>
-</div>
+<p align="center"><sub>Dheeraj Yadav · Auto-synced daily via GitHub Actions · Inspired by <a href="https://www.gitskins.com/readme-generator?template=community-cat-fullstack-read-me-4a6c">Cat Fullstack Read.me</a> by <a href="https://www.gitskins.com/creators/Lele97">@Lele97</a></sub></p>
